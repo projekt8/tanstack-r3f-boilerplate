@@ -58,8 +58,8 @@
     "zustand": "5.0.14"
   },
   "devDependencies": {
-    "@fontsource-variable/inter": "5.3.0",
-    "@fontsource-variable/playfair-display": "5.3.0",
+    "@fontsource-variable/inter": "6.0.1",
+    "@fontsource-variable/playfair-display": "6.0.1",
     "@pmndrs/assets": "1.7.0",
     "@tanstack/devtools-vite": "0.8.3",
     "@tanstack/eslint-config": "0.4.0",
@@ -72,8 +72,8 @@
     "commander": "15.0.0",
     "prettier": "3.9.6",
     "prettier-plugin-tailwindcss": "0.8.1",
-    "ts-morph": "28.0.0",
-    "typescript": "6.0.3",
+    "ts-morph": "29.1.1",
+    "typescript": "7.1.2",
     "vite": "8.0.16",
     "vite-plugin-glsl": "1.6.0",
     "vite-plugin-svgr": "5.2.0",
